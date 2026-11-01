@@ -52,6 +52,14 @@ export const MonsterDrops: Partial<Record<EItem, EMonster[]>> = {
     [EItem.ANCIENT_REMNANT]: [],
     [EItem.FOSSILISED_DUNG]: [],
 
+    // TFA
+    [EItem.RONDACHE]: [],
+    [EItem.ZORYAS_TOME_UNCHARGED]: [],
+    [EItem.HORN_OF_BRAN]: [],
+    [EItem.ASCENSION_CROSSBOWS]: [],
+    [EItem.OBLIGATOR_UNCHARGED]: [],
+    [EItem.ORION]: [],
+
     // DT2
     // Duke Sucellus
     [EItem.BARON]: [],
@@ -308,6 +316,7 @@ export const MonsterDrops: Partial<Record<EItem, EMonster[]>> = {
     [EItem.SUNFIRE_FANATIC_HELM]: [],
     [EItem.ECHO_CRYSTAL]: [],
     [EItem.TONALZTICS_OF_RALOS_UNCHARGED]: [],
+    [EItem.DIZANAS_QUIVER_UNCHARGED]: [],
     [EItem.SMOL_HEREDIT]: [],
 
     // The Gauntlet
@@ -524,12 +533,37 @@ export const MonsterDrops: Partial<Record<EItem, EMonster[]>> = {
     [EItem.OBSIDIAN_HELMET]: [],
     [EItem.OBSIDIAN_PLATEBODY]: [],
     [EItem.OBSIDIAN_PLATELEGS]: [],
+    [EItem.FIRE_CAPE]: [],
+    [EItem.INFERNAL_CAPE]: [],
 
     // Misc
     [EItem.DRAGON_WARHAMMER]: [],
 
     [EItem.DRAGON_AXE]: [],
     [EItem.ZENYTE_SHARD]: [],
+
+    [EItem.MYSTIC_HAT_LIGHT]: [],
+    [EItem.MYSTIC_ROBE_TOP_LIGHT]: [],
+    [EItem.MYSTIC_ROBE_BOTTOM_LIGHT]: [],
+    [EItem.MYSTIC_GLOVES_LIGHT]: [],
+    [EItem.MYSTIC_BOOTS_LIGHT]: [],
+    [EItem.MYSTIC_HAT_DARK]: [],
+    [EItem.MYSTIC_ROBE_TOP_DARK]: [],
+    [EItem.MYSTIC_ROBE_BOTTOM_DARK]: [],
+    [EItem.MYSTIC_GLOVES_DARK]: [],
+    [EItem.MYSTIC_BOOTS_DARK]: [],
+    [EItem.MYSTIC_HAT_DUSK]: [],
+    [EItem.MYSTIC_ROBE_TOP_DUSK]: [],
+    [EItem.MYSTIC_ROBE_BOTTOM_DUSK]: [],
+    [EItem.MYSTIC_GLOVES_DUSK]: [],
+    [EItem.MYSTIC_BOOTS_DUSK]: [],
+
+
+    [EItem.JEWELLERS_CHISEL]: [],
+    [EItem.MERFOLK_TRIDENT]: [],
+    [EItem.PHARAOHS_SCEPTRE]: [],
+    [EItem.MASK_OF_RANUL]: [],
+
 
     // Wintertodt
     [EItem.TOME_OF_FIRE_EMPTY]: [],
@@ -548,6 +582,33 @@ export const MonsterDrops: Partial<Record<EItem, EMonster[]>> = {
     [EItem.BIG_HARPOONFISH]: [],
     [EItem.TINY_TEMPOR]: [],
     [EItem.DRAGON_HARPOON]: [],
+
+    // Vale Totems
+    [EItem.BOW_STRING_SPOOL]: [],
+    [EItem.FLETCHING_KNIFE]: [],
+    [EItem.ENT_BRANCH]: [],
+    [EItem.GREENMAN_MASK]: [],
+
+    // Guardians of the Rift
+    [EItem.CATALYTIC_TALISMAN]: [],
+    [EItem.ABYSSAL_NEEDLE]: [],
+    [EItem.ABYSSAL_LANTERN]: [],
+    [EItem.ABYSSAL_RED_DYE]: [],
+    [EItem.ABYSSAL_GREEN_DYE]: [],
+    [EItem.ABYSSAL_BLUE_DYE]: [],
+    [EItem.ABYSSAL_PEARLS]: [],
+    [EItem.ABYSSAL_PROTECTOR]: [],
+    [EItem.LOST_BAG]: [],
+
+    // Hunter Rumours
+    [EItem.HUNTSMANS_KIT]: [],
+    [EItem.GUILD_HUNTER_HEADWEAR]: [],
+    [EItem.GUILD_HUNTER_TOP]: [],
+    [EItem.GUILD_HUNTER_LEGS]: [],
+    [EItem.GUILD_HUNTER_BOOTS]: [],
+    [EItem.ENHANCED_QUETZAL_WHISTLE_BLUEPRINT]: [],
+    [EItem.PERFECTED_QUETZAL_WHISTLE_BLUEPRINT]: [],
+    [EItem.QUETZIN]: [],
 
     // Clue Scrolls
     // Easy
